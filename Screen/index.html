@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capstone Project - Website Development</title>
+    <style>
+        :root {
+            --primary: #3498db;
+            --secondary: #2ecc71;
+            --accent: #e74c3c;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin: 1.5rem 0 1rem;
+            color: var(--dark);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            font-size: 1.4rem;
+            margin: 1.2rem 0 0.8rem;
+            color: var(--primary);
+        }
+        
+        .module {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .module:hover {
+            transform: translateY(-5px);
+        }
+        
+        .task {
+            background: var(--light);
+            padding: 1rem;
+            margin: 0.8rem 0;
+            border-left: 4px solid var(--secondary);
+            border-radius: 4px;
+        }
+        
+        .points {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-left: 0.5rem;
+        }
+        
+        .progress-container {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow);
+        }
+        
+        .progress-bar {
+            height: 20px;
+            background: #e0e0e0;
+            border-radius: 10px;
+            margin: 1rem 0;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary), var(--primary));
+            border-radius: 10px;
+            width: 30%; /* Current progress */
+            transition: width 1s ease;
+        }
+        
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .link-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        .link-btn:hover {
+            background: var(--dark);
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .links {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Capstone Project</h1>
+            <p>Website Development Journey</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="progress-container">
+            <h2>Project Progress</h2>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p>Overall Completion: <strong>30%</strong> (30 of 100 points completed)</p>
+        </div>
+        
+        <div class="module">
+            <h2>Module 1: Getting Started with the Capstone <span class="points">6 pts</span></h2>
+            <div class="task">
+                <h3>Create Mockup Designs for Website Layouts <span class="points">6 pts</span></h3>
+                <p>Design wireframes and mockups for the website layout using tools like Figma or Adobe XD.</p>
+            </div>
+        </div>
+        
+        <div class="module">
+            <h2>Module 2: Developing Static Website Components using HTML & CSS <span class="points">1 pt</span></h2>
+            <div class="task">
+                <h3>Create readme.md <span class="points">1 pt</span></h3>
+                <p>Document the project setup, structure, and instructions in a README.md file.</p>
+            </div>
+        </div>
+        
+        <div class="module">
+            <h2>Module 3: Developing Dynamic React Components - Part I <span class="points">4 pts</span></h2>
+            <div class="task">
+                <h3>Convert Static Pages to Dynamic React Components <span class="points">3 pts</span></h3>
+                <p>Transform static HTML/CSS pages into reusable React components.</p>
+            </div>
+            <div class="task">
+                <h3>Build the Appointment Booking Component <span class="points">1 pt</span></h3>
+                <p>Create a component that allows users to book appointments with date and time selection.</p>
+            </div>
+        </div>
+        
+        <div class="module">
+            <h2>Module 4: Developing Dynamic React Components – Part II <span class="points">5 pts</span></h2>
+            <div class="task">
+                <h3>Build the Notification Component <span class="points">1 pt</span></h3>
+                <p>Create a component to display notifications to users.</p>
+            </div>
+            <div class="task">
+                <h3>Integrate Existing Functionality <span class="points">1 pt</span></h3>
+                <p>Connect all components to work together seamlessly.</p>
+            </div>
+            <div class="task">
+                <h3>Build the Reviews Component <span class="points">2 pts</span></h3>
+                <p>Develop a component for users to view and submit reviews.</p>
+            </div>
+            <div class="task">
+                <h3>Build the Profile Component (Profile Management) <span class="points">1 pt</span></h3>
+                <p>Create a user profile management component with edit capabilities.</p>
+            </div>
+        </div>
+        
+        <div class="module">
+            <h2>Module 5: Building, Deploying, and Updating the Website <span class="points">14 pts</span></h2>
+            <div class="task">
+                <h3>Build and Deploy the Website <span class="points">1 pt</span></h3>
+                <p>Compile the project and deploy it to a hosting platform.</p>
+            </div>
+            <div class="task">
+                <h3>Update Components and Redeploy the Website <span class="points">1 pt</span></h3>
+                <p>Make necessary updates and redeploy the improved version.</p>
+            </div>
+            <div class="task">
+                <h3>Provide the link to the GitHub repository <span class="points">8 pts</span></h3>
+                <p>Share the GitHub repository containing all project code.</p>
+            </div>
+            <div class="task">
+                <h3>Provide the link to the screenshot folder in the GitHub repository <span class="points">4 pts</span></h3>
+                <p>Include a folder with screenshots of the website at different stages.</p>
+            </div>
+        </div>
+        
+        <div class="links">
+            <a href="#" class="link-btn">GitHub Repository</a>
+            <a href="#" class="link-btn">Live Website</a>
+            <a href="#" class="link-btn">Project Documentation</a>
+            <a href="#" class="link-btn">Screenshot Gallery</a>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>Capstone Project &copy; 2023 | Website Development</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Simple animation for progress bar
+        document.addEventListener('DOMContentLoaded', function() {
+            const progressBar = document.querySelector('.progress');
+            setTimeout(() => {
+                progressBar.style.width = '30%';
+            }, 500);
+        });
+    </script>
+</body>
+</html>
